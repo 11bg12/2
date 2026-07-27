@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acesso Exclusivo</title>
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: #0b0b0c; color: #ffffff; display: flex; justify-content: center; align-items: center; height: 100vh; padding: 20px; }
+        .container { text-align: center; max-width: 400px; width: 100%; background: #121214; padding: 40px 30px; border-radius: 20px; border: 1px solid #202024; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8); }
+        .icon { font-size: 60px; margin-bottom: 20px; }
+        h1 { font-size: 24px; margin-bottom: 15px; font-weight: 700; color: #fff; }
+        p { font-size: 16px; color: #c4c4cc; margin-bottom: 35px; line-height: 1.6; }
+        
+        .btn {
+            display: inline-block;
+            width: 100%;
+            background: linear-gradient(90deg, #0088cc, #00a6ff);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 20px;
+            border-radius: 12px;
+            font-weight: 800;
+            font-size: 18px;
+            text-transform: uppercase;
+            border: none;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            animation: pulse 1.2s infinite; /* Animação mais rápida */
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(0, 166, 255, 0.6);
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(0, 166, 255, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(0, 166, 255, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(0, 166, 255, 0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="icon">🚀</div>
+        <h1>Verificação Final</h1>
+        <p>Tudo pronto! Clique no botão abaixo para liberar seu acesso ao conteúdo.</p>
+        
+        <a href="https://telegram.me/secret_yp_bot" class="btn">LIBERAR ACESSO AGORA</a>
+    </div>
+
+</body>
+</html>
